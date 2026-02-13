@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>رسالة لـ Janjona ❤️</title>
+<style>
+body { margin:0; padding:0; font-family: 'Segoe UI', sans-serif; background: #ffe6ec; text-align:center; color:#b03060; overflow-x:hidden;}
+.container { margin-top:80px; padding:20px;}
+h1 { font-size:38px; margin-bottom:20px;}
+.message-box { background:white; padding:25px; border-radius:20px; max-width:600px; margin:auto; font-size:20px; line-height:1.6; box-shadow:0 5px 15px rgba(0,0,0,0.1);}
+nav { margin-top:30px;}
+nav a { text-decoration:none; color:white; background:#ff4d88; padding:12px 25px; border-radius:25px; margin:5px; display:inline-block; transition:0.3s;}
+nav a:hover { background:#e6005c; }
+.heart { position:fixed; bottom:-10px; color:#ff4d88; animation: floatUp 6s linear infinite;}
+@keyframes floatUp {0% {transform:translateY(0); opacity:1;} 100% {transform:translateY(-800px); opacity:0;}}
+</style>
+</head>
+<body>
+<div class="container">
+<h1>رسالة حب لـ Janjona 💖</h1>
+<div class="message-box">
+<!-- اكتب رسالتك هنا -->
+اكتب رسالتك الجميلة هنا ❤️
+</div>
+
+<nav>
+<a href="photos.html">الصور 📸</a>
+<a href="music.html">الأغنية + العداد 🎵⏳</a>
+<a href="surprise.html">المفاجأة ❤️</a>
+</nav>
+</div>
+
+<script>
+// قلوب طايرة
+setInterval(function(){
+  var heart=document.createElement("div");
+  heart.className="heart"; heart.innerHTML="❤";
+  heart.style.left=Math.random()*100+"vw";
+  heart.style.fontSize=(Math.random()*20+15)+"px";
+  document.body.appendChild(heart);
+  setTimeout(()=>heart.remove(),6000);
+},800);
+</script>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>صورنا 📸</title>
+<style>
+body { margin:0; padding:0; font-family:'Segoe UI', sans-serif; background:#fff0f5; text-align:center; color:#b03060; overflow-x:hidden;}
+.container { margin-top:50px; padding:20px;}
+h1 { font-size:38px; margin-bottom:20px;}
+img { width:250px; border-radius:20px; margin:15px; transition: transform 0.3s;}
+img:hover { transform: scale(1.05);}
+nav { margin-top:20px;}
+nav a { text-decoration:none; color:white; background:#ff4d88; padding:12px 25px; border-radius:25px; margin:5px; display:inline-block; transition:0.3s;}
+nav a:hover { background:#e6005c;}
+.heart { position:fixed; bottom:-10px; color:#ff4d88; animation: floatUp 6s linear infinite;}
+@keyframes floatUp {0%{transform:translateY(0);opacity:1;}100%{transform:translateY(-800px);opacity:0;}}
+</style>
+</head>
+<body>
+<div class="container">
+<h1>صورنا الجميلة 📸</h1>
+<img src="photo1.jpg">
+<img src="photo2.jpg">
+<img src="photo3.jpg">
+
+<nav>
+<a href="index.html">الرسالة 💌</a>
+<a href="music.html">الأغنية + العداد 🎵⏳</a>
+<a href="surprise.html">المفاجأة ❤️</a>
+</nav>
+</div>
+
+<script>
+setInterval(function(){var heart=document.createElement("div");heart.className="heart";heart.innerHTML="❤";heart.style.left=Math.random()*100+"vw";heart.style.fontSize=(Math.random()*20+15)+"px";document.body.appendChild(heart);setTimeout(()=>heart.remove(),6000);},800);
+</script>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>أغنيتنا + العداد 🎵⏳</title>
+<style>
+body { margin:0; padding:0; font-family:'Segoe UI', sans-serif; background:#ffe6ec; text-align:center; color:#b03060; overflow-x:hidden;}
+.container { margin-top:50px; padding:20px;}
+h1 { font-size:38px; margin-bottom:20px;}
+.counter { margin:20px auto; font-size:22px; background:#fff; display:inline-block; padding:12px 20px; border-radius:20px; box-shadow:0 5px 15px rgba(0,0,0,0.1);}
+iframe { border-radius:12px; margin-top:20px;}
+nav { margin-top:30px;}
+nav a { text-decoration:none; color:white; background:#ff4d88; padding:12px 25px; border-radius:25px; margin:5px; display:inline-block; transition:0.3s;}
+nav a:hover { background:#e6005c;}
+.heart { position:fixed; bottom:-10px; color:#ff4d88; animation: floatUp 6s linear infinite;}
+@keyframes floatUp {0%{transform:translateY(0);opacity:1;}100%{transform:translateY(-800px);opacity:0;}}
+</style>
+</head>
+<body>
+<div class="container">
+<h1>أغنيتنا + العداد 🎵⏳</h1>
+
+<!-- العداد -->
+<div class="counter">
+بقالنا مع بعض: <br>
+<span id="days"></span> يوم 💕
+</div>
+
+<!-- الأغنية -->
+<iframe id="songIframe" src="https://open.spotify.com/embed/track/YOUR_LINK" width="300" height="80" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe>
+
+<nav>
+<a href="index.html">الرسالة 💌</a>
+<a href="photos.html">الصور 📸</a>
+<a href="surprise.html">المفاجأة ❤️</a>
+</nav>
+</div>
+
+<script>
+var startDate=new Date("2023-08-01");
+function updateCounter(){var today=new Date();var diff=today-startDate;var days=Math.floor(diff/(1000*60*60*24));document.getElementById("days").innerHTML=days;}
+updateCounter();
+
+setInterval(function(){var heart=document.createElement("div");heart.className="heart";heart.innerHTML="❤";heart.style.left=Math.random()*100+"vw";heart.style.fontSize=(Math.random()*20+15)+"px";document.body.appendChild(heart);setTimeout(()=>heart.remove(),6000);},800);
+</script>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>المفاجأة ❤️</title>
+<style>
+body { margin:0; padding:0; font-family:'Segoe UI', sans-serif; background:#fff0f5; text-align:center; color:#d63384; overflow-x:hidden;}
+.container { margin-top:80px; padding:20px;}
+h1 { font-size:38px; margin-bottom:20px;}
+p { font-size:22px;}
+nav { margin-top:30px;}
+nav a { text-decoration:none; color:white; background:#ff4d88; padding:12px 25px; border-radius:25px; margin:5px; display:inline-block; transition:0.3s;}
+nav a:hover { background:#e6005c;}
+.heart { position:fixed; bottom:-10px; color:#ff4d88; animation: floatUp 6s linear infinite;}
+@keyframes floatUp {0%{transform:translateY(0);opacity:1;}100%{transform:translateY(-800px);opacity:0;}}
+</style>
+</head>
+<body>
+<div class="container">
+<h1>المفاجأة 💖</h1>
+<p>بحبك قد الدنيا كلها ❤️</p>
+
+<nav>
+<a href="index.html">الرسالة 💌</a>
+<a href="photos.html">الصور 📸</a>
+<a href="music.html">الأغنية + العداد 🎵⏳</a>
+</nav>
+</div>
+
+<script>
+setInterval(function(){var heart=document.createElement("div");heart.className="heart";heart.innerHTML="❤";heart.style.left=Math.random()*100+"vw";heart.style.fontSize=(Math.random()*20+15)+"px";document.body.appendChild(heart);setTimeout(()=>heart.remove(),6000);},800);
+</script>
+</body>
+</html>
